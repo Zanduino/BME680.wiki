@@ -6,4 +6,4 @@ The function [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOv
 ### Oversampling
 The function [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOversampling()) allows oversampling rates to be set for each of the 3 sensing components of the BME280, the keywords that can be used as parameters here are: "_SensorOff_", "_Oversample1_", "_Oversample2_", "_Oversample4_", "_Oversample8_" and "_Oversample16_" to indicate which level of oversampling to use.
 ### IIR Filters
-The [iirFilter()](https://github.com/SV-Zanshin/BME680/wiki/iirFilter()) function allows setting the [IIR filter](https://en.wikipedia.org/wiki/Infinite_impulse_response) value. The keywords that can be used as parameters here are: "_IIROff_", "_IIR2_", "_IIR4_", "_IIR8_", "_IIR16_", "_IIR32_","_IIR64_", and "_IIR128_".
+The [SetIIRFilter()](https://github.com/SV-Zanshin/BME680/wiki/iirFilter()) function allows setting the [IIR filter](https://en.wikipedia.org/wiki/Infinite_impulse_response) value. The keywords that can be used as parameters here are: "_IIROff_", "_IIR2_", "_IIR4_", "_IIR8_", "_IIR16_", "_IIR32_","_IIR64_", and "_IIR128_".
