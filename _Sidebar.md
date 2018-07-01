@@ -5,7 +5,7 @@
 ## Public Functions
 [begin()](https://github.com/SV-Zanshin/BME680/wiki/begin())  
 [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOversampling())  
-[iirFilter()](https://github.com/SV-Zanshin/BME680/wiki/setIIRFilter())  
+[SetIIRFilter()](https://github.com/SV-Zanshin/BME680/wiki/setIIRFilter())  
 [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData())  
 [reset()](https://github.com/SV-Zanshin/BME680/wiki/reset())  
 ## Public Variables
