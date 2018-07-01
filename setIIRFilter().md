@@ -17,11 +17,11 @@ Any other value is ignored.
 
 ### Example:
 
-    BME280_Class BME280;  // Instantiate class    
+    BME680_Class BME680;  // Instantiate class    
     ...    
-    while (!BME280.begin()) {                          // Find on I2C bus
-      Serial.println("Error, unable to find BME280."); // Show error message
+    while (!BME680.begin()) {                          // Find on I2C bus
+      Serial.println("Error, unable to find BME680."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
-    uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
+    uint8 deviceMode = BME680.mode(NormalMode); // Set normal mode
     BME280.iirFilter(IIR8); // Set IIR Filtering to 8x
