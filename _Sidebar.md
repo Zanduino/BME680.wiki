@@ -7,6 +7,7 @@
 [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOversampling())  
 [SetIIRFilter()](https://github.com/SV-Zanshin/BME680/wiki/setIIRFilter())  
 [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData())  
+[waitForReadings()](https://github.com/SV-Zanshin/BME680/wiki/waitForReadings())  
 [reset()](https://github.com/SV-Zanshin/BME680/wiki/reset())  
 ## Public Variables
 -none-    
