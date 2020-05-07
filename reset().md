@@ -1,7 +1,7 @@
 ***
 **reset();**  
 ***
-This performs a hardware reset of the BME680 and then run the [begin()](https://github.com/SV-Zanshin/BME680/wiki/begin()) for the communication method that was used (I2C, hardware SPI or software SPI)
+This performs a hardware reset of the BME680 and then runs the [begin()](https://github.com/SV-Zanshin/BME680/wiki/begin()) function for the communication method that was used (I2C, hardware SPI or software SPI)
 ***
 
 ### Example:
