@@ -4,8 +4,8 @@
 This returns the most recent readings from the BME680. The function will wait for an measurement in progress to complete before returning with the new results. In order to avoid floating point, which is both slow and memory-intensive on the Arduino, the results are returned as follows:
 
 * Temperature - in degrees Celsius times 100, e.g. a value of "2526" means 25.26&deg; Celsius
-* Humidity    - percentage time 100, e.g. a value of "3407" means 34.07% humidity
-* Pressure    - in pascals, thus "99979" denotes 999.79hPa
+* Humidity    - percentage times 100, e.g. a value of "3407" means 34.07% humidity
+* Pressure    - in Pascals, thus "99979" denotes 999.79hPa
 * Gas         - ambient air quality sensor
 
 By default the function waits for any currently active conversion to complete before reading the measurements. If the caller wishes to control the execution and wait explicitly, the optional "waitSwitch" boolean can be set to "false" to disable the wait prior to the read.
