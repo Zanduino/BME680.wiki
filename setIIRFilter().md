@@ -1,7 +1,7 @@
 ***
 _[filterSetting=]_  **iirFilter([**_iirModeToUse_**]);**  
 ***
-This sets or returns the current [IIR](https://en.wikipedia.org/wiki/Infinite_impulse_response) filter setting which is used to even out measurements. When called with no parameter the IIR setting is returned, values as listed below. If a  parameter is specified the IIR filter is set accordingly. Either the [enumerated type](https://github.com/SV-Zanshin/BME680/wiki/enumerated#iir-filter) or numeric value as listed here can be used:  
+This sets or returns the current [IIR](https://en.wikipedia.org/wiki/Infinite_impulse_response) filter setting which is used to even out measurements. When called with no parameter the IIR setting is returned, values as listed below. If a  parameter is specified the IIR filter is set accordingly. Either the [enumerated type](https://github.com/SV-Zanshin/BME680/wiki/enumerated#iir-filter) or corresponding numeric value as listed here can be used:  
 
 0 or **IIROff** to turn off IIR filtering  
 1 or **IIR2** for 2x IIR filtering  
