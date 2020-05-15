@@ -1,9 +1,12 @@
 ***
-_[success=]_  **begin([I2CSpeed]);**                   // for I2C and any address  
-_[success=]_  **begin([I2CSpeed],I2CAddress);**        // for I2C and a specific address (for 2 devices)  
-_[success=]_  **begin(**_I2CAddress_**);**             // for I2C when using address 0x76 or 0x77    
-_[success=]_  **begin(**_SS_**);**                     // SS (Slave Select) Pin for HW SPI  (except 0x76 and 0x77)  
-_[success=]_  **begin(**_SS_,_MISO_,_MOSI_,_SCK_**);** // SW SPI    
+| begin() call  | Description |
+| ------------- | ------------- |
+| _[success=]_  **begin();**| Use I2C communications and auto-search for first BME680  |
+| _[success=]_  **begin(** [I2CSpeed] **);**| Use I2C communications and the specified speed (see below for values)  |
+| _[success=]_  **begin(** [I2CSpeed] , I2CAddress **);**| Use I2C communications with specific address |
+| _[success=]_  **begin(** _I2CAddress_ **);**| Use I2C communications when value is 0x76 or 0x77    |
+| _[success=]_  **begin(** _SS_ **);**| Use hardware SPI  |
+| _[success=]_  **begin(** _SS_ , _MISO_ , _MOSI_ , _SCK_ **);**| Use software SPI  |
 ***
 This function initializes the BME680 device using one of the 3 available protocols:
 1. **I2C**  
