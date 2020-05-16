@@ -6,6 +6,7 @@
 [begin()](https://github.com/SV-Zanshin/BME680/wiki/begin())  
 [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOversampling())  
 [SetIIRFilter()](https://github.com/SV-Zanshin/BME680/wiki/setIIRFilter())  
+[SetGas()](https://github.com/SV-Zanshin/BME680/wiki/setGas())  
 [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData())  
 [waitForReadings()](https://github.com/SV-Zanshin/BME680/wiki/waitForReadings())  
 [reset()](https://github.com/SV-Zanshin/BME680/wiki/reset())  
