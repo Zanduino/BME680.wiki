@@ -1,5 +1,5 @@
 ***
-_[success=]_  **setGas(**_Temperature_** , **_Duration_**);**  
+_[success=]_  **setGas(**_Temperature_ , _Duration_**);**  
 ***
 This sets the heating target temperature in degrees Celsius and heating duration in milliseconds for the gas sensor. Setting either parameter to 0 will turn off the gas sensor. The function always returns "true".
 ***
