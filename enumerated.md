@@ -1,5 +1,5 @@
 ## Enumerated Types
-Several enumerated Types / constants are declared in the library and can be used as parameters to BME280 functions rather than having to type in the associated number. The types are as follow:
+Several enumerated types / constants are declared in the library and can be used as parameters to BME280 functions rather than having to type in the associated number. The types are as follow:
 
 ### Sensors
 The function [setOversampling()](https://github.com/SV-Zanshin/BME680/wiki/setOversampling()) allows turning off each of the BME680 sensor components individually as well as setting/retrieving the oversampling rates. There are 3 keywords that can be used as parameters: "_TemperatureSensor_", "_HumiditySensor_" and "_PressureSensor_" to indicate which sensor to use.
