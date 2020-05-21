@@ -10,6 +10,7 @@ This returns the most recent readings from the BME680. The function will wait fo
 
 By default the function waits for any currently active conversion to complete before reading the measurements. If the caller wishes to control the execution and wait explicitly, the optional "waitSwitch" boolean can be set to "false" to disable the wait prior to the read.
 
+The last action performed by the call is to trigger a new conversion. This is done to speed up the response time, since a measurement can take a long time depending upon the IIR, oversampling and the gas sensor settings. This means that if, for example, a minute goes by since the last call to getSensorData() then the next call to the function will return 1-minute old data.
 ***
 
 ### Example:
