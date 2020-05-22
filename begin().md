@@ -2,8 +2,8 @@
 | begin() call  | Description |
 | ------------- | ------------- |
 | _[success=]_  **begin();** | Use I2C and auto-search for BME680  |
-| _[success=]_  **begin(** [I2CSpeed] **);** | Use I2C and the specified speed (see below)  |
-| _[success=]_  **begin(** [I2CSpeed] , I2CAddress **);** | Use I2C with specific address |
+| _[success=]_  **begin(** I2CSpeed **);** | Use I2C and the specified speed (see below)  |
+| _[success=]_  **begin(** I2CSpeed , I2CAddress **);** | Use I2C with specific address |
 | _[success=]_  **begin(** _I2CAddress_ **);** | Use I2C when value is 0x76 or 0x77    |
 | _[success=]_  **begin(** _SS_ **);** | Use hardware SPI  |
 | _[success=]_  **begin(** _SS_ , _MISO_ , _MOSI_ , _SCK_ **);** | Use software SPI  |
@@ -40,6 +40,7 @@ The I2C bus defaults to the slowest speed, 100KHz. The Bosch sensor can go much 
  <td>3.4MHz</td>
 </tr>
 </table>
+
 ***
 
 ### Example:
