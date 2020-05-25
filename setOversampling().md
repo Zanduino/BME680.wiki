@@ -1,5 +1,5 @@
 ***
-_[success = ]_  **setOversampling(**_sensor_,_oversampling_**);**  
+_[_oversampling_ = ]_  **setOversampling(**_sensor_,[_oversampling_]**);**  
 ***
 This sets the oversampling rate for one of the 3 different sensors on the BME680. The "_sensor_" parameter can be specified using an integer value as below or using the [enumerated type](https://github.com/SV-Zanshin/BME680/wiki/enumerated#sensor-types):
 * Use 0 or the enumerated variable **TemperatureSensor**  
@@ -15,6 +15,9 @@ Each sensor can be set to one of the following [enumerated type](https://github.
 * Use 5 or the enumerated variable **Oversample16** to use the maximum 16x oversampling  
 
 Any value other value is ignored.
+
+If the second parameter for the sampling rate is not specified, the current value for the BME680 oversampling for the specified sensor is returned.
+
 ***
 
 ### Example:
