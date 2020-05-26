@@ -16,7 +16,7 @@ Each sensor can be set to one of the following [enumerated type](https://github.
 
 Any value other value is ignored.
 
-If the second parameter for the sampling rate is not specified, the current value for the BME680 oversampling for the specified sensor is returned.
+The value for the BME680 oversampling for the specified sensor is returned; this will be the second parameter value. If the second parameter for the sampling rate is not specified, then no changes are made and the current setting is returned.
 
 ***
 
