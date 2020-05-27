@@ -1,9 +1,9 @@
 *Arduino* sketch to read measurements from a 2 Bosch BME680 sensor sensor using SPI and to log that data to a SD Card, also using SPI.  This example was added at Version v1.0.6 of the library.
 
 ## Compatibility
-No special processor-dependent calls are used and thus this sketch should run on any of the Arduino systems. The hardware SPI lines for SCK, MISO and MOSI are shared on both devices while the BME680 uses default "SS" Arduino pin and the SD-Card is connected to the "A6" (or pin 24) of the example Arduino Micro; this value can be changed depending upon which pin is to be used on whatever microprocessor has been selected.
+No special processor-dependent calls are used and thus this sketch should run on any of the Arduino systems. The hardware SPI lines for SCK, MISO and MOSI are shared on both devices while the BME680 uses default "SS" Arduino pin and the SD-Card is connected to the "A4" (or pin 24) of the example Arduino Micro; this value can be changed depending upon which pin is to be used on whatever microprocessor has been selected.
 
-<img src="https://github.com/SV-Zanshin/BME680/blob/master/Images/TwoBME680.jpg" align="center" width="100%"/> 
+<img src="https://github.com/SV-Zanshin/BME680/blob/master/Images/SDLoggerSPIDemo.jpg" align="center" width="100%"/> 
 
 Breadboard example above using an [Arduino Micro](https://store.arduino.cc/arduino-micro), an [Adafruit 4-channel I2C-Safe Bi-directional logic level converter](https://www.adafruit.com/product/757), a [Sparkfun BME680 Breakout board](https://www.sparkfun.com/products/16466) and a [Sparkfun SD-Card breakout board](https://www.sparkfun.com/products/544). Since the Arduino Micro is a 5V microprocessor and the BME680 breakout board is a 3V device, the select pins for both devices as well as the _MOSI_ and _SCK_ pins need to be level-shifted in both directions and care has to be taken to choose a logic level converter which is compatible with I2C as most are not. The _MISO_ line does not need to be level shifted, as a 3V output from either device will be registered as an "ON" signal by a 5V microprocessor.
 
