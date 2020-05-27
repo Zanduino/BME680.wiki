@@ -23,4 +23,5 @@
 [SPIDemo.ino](https://github.com/SV-Zanshin/BME680/wiki/SPIDemo.ino)  
 [SoftSPIDemo.ino](https://github.com/SV-Zanshin/BME680/wiki/SoftSPIDemo.ino)  
 [TwoDevicesI2CDemo.ino](https://github.com/SV-Zanshin/BME680/wiki/TwoDevicesI2CDemo.ino)  
+[SDLoggerSPIDemo.ino](https://github.com/SV-Zanshin/BME680/wiki/SDLoggerSPIDemo.ino)  
 
