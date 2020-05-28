@@ -1,4 +1,4 @@
-*Arduino* sketch to read measurements from a 2 Bosch BME680 sensor sensor using SPI and to log that data to a SD Card, also using SPI.  This example was added at Version v1.0.6 of the library.
+*Arduino* sketch to read measurements from a Bosch BME680 sensor sensor using SPI and to log that data to a SD Card, also using SPI.  This example was added at Version v1.0.6 of the library.
 
 ## Compatibility
 No special processor-dependent calls are used and thus this sketch should run on any of the Arduino systems. The hardware SPI lines for SCK, MISO and MOSI are shared on both devices while the BME680 uses default "SS" Arduino pin and the SD-Card is connected to the "A4" (or pin 24) of the example Arduino Micro; this value can be changed depending upon which pin is to be used on whatever microprocessor has been selected.
