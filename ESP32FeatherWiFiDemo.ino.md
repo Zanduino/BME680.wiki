@@ -10,7 +10,7 @@ The following changes will need to be done to the example program in order to ru
 | SD_CARD_SPI_CS_PIN | The example was written using Pin 21 (general GPIO) on the ESP32 for SPI chip select |
 | SD_CARD_SPI_CD_PIN | The example uses Pin A5 (general GPIO) on the ESP32 for carrier detect to see if a SD-Card is inserted |
 
-<img src="https://github.com/SV-Zanshin/BME680/blob/master/Images/SDLoggerSPIDemo.jpg" align="center" width="100%"/> 
+<img src="https://github.com/SV-Zanshin/BME680/blob/master/Images/Feather_SD_BME680.jpg" align="center" width="100%"/> 
 
 Breadboard example above using an [ESP32 Huzzah Feather](https://www.adafruit.com/product/3405), a [Sparkfun BME680 Breakout board](https://www.sparkfun.com/products/16466) and a [Sparkfun SD-Card breakout board](https://www.sparkfun.com/products/544). Since the ESP32 is a 3V system there is no level-shifting required for either th BME680 or the SD-Card breakout.
 
