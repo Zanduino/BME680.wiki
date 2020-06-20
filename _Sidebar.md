@@ -8,6 +8,7 @@
 [setIIRFilter()](https://github.com/SV-Zanshin/BME680/wiki/setIIRFilter())  
 [setGas()](https://github.com/SV-Zanshin/BME680/wiki/setGas())  
 [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData())  
+[getI2CAddress()](https://github.com/SV-Zanshin/BME680/wiki/getI2CAddress())  
 [waitForReadings()](https://github.com/SV-Zanshin/BME680/wiki/waitForReadings())  
 [reset()](https://github.com/SV-Zanshin/BME680/wiki/reset())  
 ## Public Variables
