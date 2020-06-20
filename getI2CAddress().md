@@ -1,7 +1,7 @@
 ***
 **getI2CAddress();**  
 ***
-This returns the I2C address of teh BME680 in use by the current instance of the library.
+This returns the I2C address of the BME680 in use by the current instance of the library.
 ***
 
 ### Example:
