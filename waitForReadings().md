@@ -1,7 +1,7 @@
 ***
-**waitSwitch();**  
+**waitForReadings();**  
 ***
-This call doesn't return until the currently active conversion process is complete.
+This call doesn't return until the currently active conversion process is complete. The [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData()) function will also wait until the active conversion is complete; this call allows the waiting to be done in the user program rather than in the library.
 
 ***
 
