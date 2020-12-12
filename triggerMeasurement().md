@@ -1,7 +1,7 @@
 ***
 **triggerMeasurement();**  
 ***
-This call forces the BME680 to make a new measurement. By default, a new measurement is automatically triggered by a call to [getSensorData()](https://github.com/SV-Zanshin/BME680/wiki/getSensorData())
+This call forces the BME680 to make a new measurement. By default, a new measurement is automatically triggered by a call to [getSensorData()](https://github.com/Zanduino/BME680/wiki/getSensorData())
 
 ***
 

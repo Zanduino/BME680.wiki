@@ -1,12 +1,12 @@
 ***
 _[_oversampling_ = ]_  **setOversampling(**_sensor_,[_oversampling_]**);**  
 ***
-This sets the oversampling rate for one of the 3 different sensors on the BME680. The "_sensor_" parameter can be specified using an integer value as below or using the [enumerated type](https://github.com/SV-Zanshin/BME680/wiki/enumerated#sensor-types):
+This sets the oversampling rate for one of the 3 different sensors on the BME680. The "_sensor_" parameter can be specified using an integer value as below or using the [enumerated type](https://github.com/Zanduino/BME680/wiki/enumerated#sensor-types):
 * Use 0 or the enumerated variable **TemperatureSensor**  
 * Use 1 or the enumerated variable **HumiditySensor**  
 * Use 2 or the enumerated variable **PressureSensor**  
 
-Each sensor can be set to one of the following [enumerated type](https://github.com/SV-Zanshin/BME680/wiki/enumerated#oversampling-types) values or the corresponding numeric values:
+Each sensor can be set to one of the following [enumerated type](https://github.com/Zanduino/BME680/wiki/enumerated#oversampling-types) values or the corresponding numeric values:
 * Use 0 or the enumerated variable **SensorOff** to disable the sensor  
 * Use 1 or the enumerated variable **Oversample1** to not use oversampling  
 * Use 2 or the enumerated variable **Oversample2** to use 2x oversampling   

@@ -3,7 +3,7 @@
 ## Compatibility
 No special processor-dependent calls are used and thus this sketch should run on any of the Arduino systems. The serial port speed defaults to 115200 baud. The 2 I2C wires/pins (_SDA_ and _SCL_) are in different locations dependent upon the processor or Arduino board in use and the example board shown above is for an Arduino Micro. The library has been tested on an Arduino Micro, Arduino ATMega 2560 and an Arduino UNO.
 
-<img src="https://github.com/SV-Zanshin/BME280/blob/master/Images/Micro_BME280_bb.png" align="center" width="50%"/> 
+<img src="https://github.com/Zanduino/BME280/blob/master/Images/Micro_BME280_bb.png" align="center" width="50%"/> 
 
 ## Function
 The BME680 is instantiated and initialised in the setup() method with the following explicit values:
